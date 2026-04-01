@@ -34,5 +34,8 @@ checkpoints/   → saved models
 ## 💡 Note
 Currently, the dataset used is small, so the generated images may not be very clear. Increasing the dataset size and training time can improve the results.
 ---
+output
+<img width="902" height="947" alt="image" src="https://github.com/user-attachments/assets/37df46f7-ee4a-436a-a6d1-561783fdd0eb" />
+
 ## 👩‍💻 Author
 Bhavya Juluru
